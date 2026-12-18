@@ -1,0 +1,14 @@
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/bin/Debug/net10.0/LeñadorAdrianBot
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/bin/Debug/net10.0/LeñadorAdrianBot.deps.json
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/bin/Debug/net10.0/LeñadorAdrianBot.runtimeconfig.json
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/bin/Debug/net10.0/LeñadorAdrianBot.dll
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/bin/Debug/net10.0/LeñadorAdrianBot.pdb
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.AssemblyInfoInputs.cache
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.AssemblyInfo.cs
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.dll
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/refint/LeñadorAdrianBot.dll
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.pdb
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.genruntimeconfig.cache
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/ref/LeñadorAdrianBot.dll
