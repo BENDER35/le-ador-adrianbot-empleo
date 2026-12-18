@@ -12,3 +12,4 @@
 /home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.pdb
 /home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.genruntimeconfig.cache
 /home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/ref/LeñadorAdrianBot.dll
+/home/bender/Descargas/leñador-adrianbot-empleo-modogestcitofempmad/LeñadorAdrianBot/obj/Debug/net10.0/LeñadorAdrianBot.sourcelink.json

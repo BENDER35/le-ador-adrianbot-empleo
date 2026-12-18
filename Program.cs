@@ -26,16 +26,22 @@ namespace LeñadorAdrianBot
         {
             Console.Title = "Leñador Adrian-Bot - Gestor de citas oficinas empleo Madrid";
 
-            // 1. Show program name
+            // Show program name
             Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("==========================================");
             Console.WriteLine("leñador adrian-bot modo gestor de citas telefonicas o presenciales de las oficinas de empleo de la comunidad de madrid");
             Console.WriteLine("==========================================");
             Console.ResetColor();
 
-            // 2. Introducir código postal
-            Console.Write("Introduce tu código postal: ");
-            string postalCode = Console.ReadLine() ?? "";
+            // Try to get postal code from command line args, otherwise prompt interactively
+            string postalCode = args.Length > 0 ? args[0] : "";
+
+            // If no postal code provided interactively, ask for it
+            if (string.IsNullOrWhiteSpace(postalCode))
+            {
+                Console.Write("Introduce tu código postal: ");
+                postalCode = Console.ReadLine() ?? "";
+            }
 
             // Filter offices by postal code
             var matchingOffices = Offices.Where(o => o.PostalCode == postalCode).ToList();
@@ -49,15 +55,15 @@ namespace LeñadorAdrianBot
             Console.WriteLine("\nElige la parte:");
             for (int i = 0; i < ServiceAreas.Length; i++)
                 Console.WriteLine($"{i + 1}. {ServiceAreas[i]}");
-            int choiceArea = GetIntInput("Opción ", ServiceAreas.Length) - 1;
-            string selectedArea = ServiceAreas[choiceArea];
+            int choiceArea = GetIntInput("Opción ", ServiceAreas.Length);
+            string selectedArea = ServiceAreas[choiceArea - 1];
 
             // 4. Elegir entre formación dentro de la oficina o tramites de la demanda
             Console.WriteLine("\nElige el subárea:");
             for (int i = 0; i < ServiceSubareas.Length; i++)
                 Console.WriteLine($"{i + 1}. {ServiceSubareas[i]}");
-            int choiceSub = GetIntInput("Opción ", ServiceSubareas.Length) - 1;
-            string selectedSub = ServiceSubareas[choiceSub];
+            int choiceSub = GetIntInput("Opción ", ServiceSubareas.Length);
+            string selectedSub = ServiceSubareas[choiceSub - 1];
 
             // 5. El siguiente lo que cubre eso (we'll just ask for description)
             Console.WriteLine("\nIndica qué cubre esta elección (ej. desempleo, formación, etc.):");
@@ -71,15 +77,15 @@ namespace LeñadorAdrianBot
             Console.WriteLine("\nTipo de cita:");
             for (int i = 0; i < AppointmentTypes.Length; i++)
                 Console.WriteLine($"{i + 1}. {AppointmentTypes[i]}");
-            int choiceType = GetIntInput("Opción ", AppointmentTypes.Length) - 1;
-            string selectedType = AppointmentTypes[choiceType];
+            int choiceType = GetIntInput("Opción ", AppointmentTypes.Length);
+            string selectedType = AppointmentTypes[choiceType - 1];
 
             // 8. Seleccionar oficina (entre matchingOffices)
             Console.WriteLine("\nOficinas disponibles para tu código postal:");
             for (int i = 0; i < matchingOffices.Count; i++)
                 Console.WriteLine($"{i + 1}. {matchingOffices[i].Name} ({matchingOffices[i].Address})");
-            int choiceOffice = GetIntInput("Opción ", matchingOffices.Count) - 1;
-            Office selectedOffice = matchingOffices[choiceOffice];
+            int choiceOffice = GetIntInput("Opción ", matchingOffices.Count);
+            Office selectedOffice = matchingOffices[choiceOffice - 1];
 
             // 9. Teclan datos personales (nombre, etc.)
             Console.Write("Nombre y apellidos: ");
